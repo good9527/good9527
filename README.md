@@ -1,4 +1,10 @@
-<h1 align="center">👋 Hi, I'm good9527</h1>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg" />
+    <img src="assets/header-dark.svg" alt="good9527" width="100%" />
+  </picture>
+</p>
 
 <p align="center">
   <b>🛠️ AI 原生应用探索者 · 桌面客户端深度汉化工具链作者 · 民生开源实践者</b><br/>
@@ -12,7 +18,7 @@
 
 ---
 
-## 🚀 开源项目矩阵
+### `01` · Selected Projects
 
 | 项目 | 简介与直达链接 | 状态 / 演示 |
 |:---|:---|:---:|
