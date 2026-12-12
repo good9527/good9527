@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 178" width="440" height="178">
+  <rect x="1" y="1" width="438" height="176" rx="16" fill="#ffffff" stroke="#e4e4e7" stroke-width="1"/>
+  <circle cx="28" cy="30" r="5" fill="#f59e0b"/>
+  <text x="42" y="35" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="15.5" font-weight="700" fill="#18181b">Claude-Desktop-Chinese</text>
+  <rect x="339.4" y="19" width="78.6" height="22" rx="11.0" fill="#f4f4f5" stroke="#e4e4e7" stroke-width="1"/>
+  <text x="351.4" y="33.7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="10.5" font-weight="500" fill="#71717a">v2.1 · 热门</text>
+  <text x="22" y="61" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#71717a">Anthropic Claude Desktop 全量中文汉化与自愈系统</text>
+  <text x="22" y="90" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12.5" fill="#3f3f46">22,337 词条 100% 精准覆盖，突破 MSIX 权限锁，</text>
+  <text x="22" y="110" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12.5" fill="#3f3f46">PS 5.1/7+ 零 BOM 安全合并与全平台自动保活。</text>
+    <rect x="22.0" y="134" width="96.0" height="24" rx="12.0" fill="#f4f4f5" stroke="#e4e4e7" stroke-width="1"/>
+  <circle cx="37.5" cy="146.0" r="3.5" fill="#f59e0b"/>
+  <text x="47.0" y="149.7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="10.5" font-weight="500" fill="#27272a">22,337 词条</text>
+  <rect x="126.0" y="134" width="78.2" height="24" rx="12.0" fill="#f4f4f5" stroke="#e4e4e7" stroke-width="1"/>
+  <text x="138.0" y="149.7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="10.5" font-weight="500" fill="#27272a">MSIX 穿透</text>
+  <rect x="212.2" y="134" width="79.5" height="24" rx="12.0" fill="#f4f4f5" stroke="#e4e4e7" stroke-width="1"/>
+  <text x="224.2" y="149.7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="10.5" font-weight="500" fill="#27272a">PowerShell</text>
+  <rect x="299.7" y="134" width="58.9" height="24" rx="12.0" fill="#f4f4f5" stroke="#e4e4e7" stroke-width="1"/>
+  <text x="311.7" y="149.7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="10.5" font-weight="500" fill="#27272a">Python</text>
+</svg>

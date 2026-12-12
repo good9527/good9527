@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 178" width="440" height="178">
+  <rect x="1" y="1" width="438" height="176" rx="16" fill="#141820" stroke="#262d3a" stroke-width="1"/>
+  <circle cx="28" cy="30" r="5" fill="#3b82f6"/>
+  <text x="42" y="35" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="15.5" font-weight="700" fill="#f4f4f5">Antigravity-Chinese-Patch</text>
+  <rect x="362.2" y="19" width="55.8" height="22" rx="11.0" fill="#1d232e" stroke="#2e3747" stroke-width="1"/>
+  <text x="374.2" y="33.7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="10.5" font-weight="500" fill="#9ca3af">全平台</text>
+  <text x="22" y="61" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#9ca3af">Google Antigravity 深度中文汉化补丁</text>
+  <text x="22" y="90" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12.5" fill="#cbd5e1">四级自愈守护架构与零依赖原生热注入，</text>
+  <text x="22" y="110" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12.5" fill="#cbd5e1">官方升级后自动恢复中文界面，无感保活。</text>
+    <rect x="22.0" y="134" width="79.4" height="24" rx="12.0" fill="#1d232e" stroke="#2e3747" stroke-width="1"/>
+  <circle cx="37.5" cy="146.0" r="3.5" fill="#3b82f6"/>
+  <text x="47.0" y="149.7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="10.5" font-weight="500" fill="#e2e8f0">四级自愈</text>
+  <rect x="109.4" y="134" width="77.0" height="24" rx="12.0" fill="#1d232e" stroke="#2e3747" stroke-width="1"/>
+  <text x="121.4" y="149.7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="10.5" font-weight="500" fill="#e2e8f0">原生热注入</text>
+  <rect x="194.4" y="134" width="79.5" height="24" rx="12.0" fill="#1d232e" stroke="#2e3747" stroke-width="1"/>
+  <text x="206.4" y="149.7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="10.5" font-weight="500" fill="#e2e8f0">PowerShell</text>
+  <rect x="281.9" y="134" width="58.9" height="24" rx="12.0" fill="#1d232e" stroke="#2e3747" stroke-width="1"/>
+  <text x="293.9" y="149.7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="10.5" font-weight="500" fill="#e2e8f0">Python</text>
+</svg>

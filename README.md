@@ -1,23 +1,105 @@
-### good9527
+<div align="center">
 
-独立开发者，关注 **AI 桌面工具链**、**Windows 系统工程 / MCP** 与 **GIS / 民生数据应用**。
+<h2>你好，我是 good9527</h2>
+
+<p>
+  <strong>AI 桌面工具链作者 · Windows 系统与 MCP 探索者 · GIS 与民生开源实践者</strong><br/>
+  <sub>用工程化思维驱动 AI，持续打磨好用、克制、稳定的中文开源工具</sub>
+</p>
+
+<p>
+  <a href="https://good9527.github.io/china-medical-insurance/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/pill-demo-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/pill-demo-light.svg" />
+      <img src="assets/pill-demo-dark.svg" alt="全国医保估算平台 · 在线体验" height="36" />
+    </picture>
+  </a>
+  &nbsp;&nbsp;
+  <a href="mailto:keepkid0824@gmail.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/pill-email-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/pill-email-light.svg" />
+      <img src="assets/pill-email-dark.svg" alt="keepkid0824@gmail.com" height="36" />
+    </picture>
+  </a>
+</p>
+
+</div>
 
 ---
 
-#### 开源项目
+### 开源项目矩阵
 
-- [**Claude-Desktop-Chinese**](https://github.com/good9527/Claude-Desktop-Chinese) — Claude Desktop 全量中文汉化与自愈系统（22,337 词条 · MSIX 权限穿透 · PS 5.1/7+ 零 BOM）
-- [**Antigravity-Chinese-Patch**](https://github.com/good9527/Antigravity-Chinese-Patch) — Google Antigravity 全平台中文汉化补丁与四级自愈守护
-- [**ovobj-converter**](https://github.com/good9527/ovobj-converter) — 奥维 `.ovobj` 原生二进制矢量编解码与多格式 GIS / CAD 转换工具
-- [**win-automation-mcp**](https://github.com/good9527/win-automation-mcp) — 基于原生 Win32 / UIAutomation API 的本地离线 Windows 桌面自动化 MCP 服务器
-- [**china-medical-insurance**](https://github.com/good9527/china-medical-insurance) — 全国医疗保险待遇估算与政策知识库（348 个统筹区 · [在线体验 ↗](https://good9527.github.io/china-medical-insurance/)）
+<p align="center">
+  <a href="https://github.com/good9527/Claude-Desktop-Chinese">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/card-claude-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/card-claude-light.svg" />
+      <img src="assets/card-claude-dark.svg" alt="Claude-Desktop-Chinese" width="48.5%" />
+    </picture>
+  </a>
+  &nbsp;
+  <a href="https://github.com/good9527/Antigravity-Chinese-Patch">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/card-antigravity-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/card-antigravity-light.svg" />
+      <img src="assets/card-antigravity-dark.svg" alt="Antigravity-Chinese-Patch" width="48.5%" />
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/good9527/ovobj-converter">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/card-ovobj-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/card-ovobj-light.svg" />
+      <img src="assets/card-ovobj-dark.svg" alt="ovobj-converter" width="48.5%" />
+    </picture>
+  </a>
+  &nbsp;
+  <a href="https://github.com/good9527/win-automation-mcp">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/card-mcp-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/card-mcp-light.svg" />
+      <img src="assets/card-mcp-dark.svg" alt="win-automation-mcp" width="48.5%" />
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/good9527/china-medical-insurance">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/card-medical-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/card-medical-light.svg" />
+      <img src="assets/card-medical-dark.svg" alt="china-medical-insurance" width="98.5%" />
+    </picture>
+  </a>
+</p>
 
 ---
 
-#### 技术栈
+### 技术栈与工具箱
 
-Python · PowerShell · TypeScript · Vue 3 · Vite · uni-app · Electron · MCP · GIS
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg" />
+    <img src="assets/stack-dark.svg" alt="技术栈胶囊墙" width="100%" />
+  </picture>
+</p>
 
 ---
 
-联系：[keepkid0824@gmail.com](mailto:keepkid0824@gmail.com)
+### 专注方向
+
+- **桌面客户端逆向与汉化** — 攻克 Windows MSIX 权限锁、零 BOM 增量注入与全平台自愈守护架构
+- **多智能体工程编排** — 调度多 Agent 协同完成深度代码审查、自动化回归测试与全量校验
+- **GIS 与空间二进制工具** — 原生解析 `.ovobj` 二进制矢量格式，打通多格式 GIS / CAD 数据流转
+- **民生硬核开源实践** — 穿透 348 个医保统筹区公开政策，构建 7,184 项自动化核验的零幻觉估算知识库
+
+---
+
+<p align="center">
+  <sub>如果这些开源项目对你有帮助，欢迎点个 Star 支持 · 联系邮箱：<a href="mailto:keepkid0824@gmail.com">keepkid0824@gmail.com</a></sub>
+</p>
